@@ -1,11 +1,11 @@
 {
-  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
-  "specVersion": "1.6",
+  "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:2a3c49c3-5594-447a-809f-0143059885fa",
+  "serialNumber": "urn:uuid:c9305033-e616-4db2-823d-6c364973ca03",
   "metadata": {
-    "timestamp": "2026-11-04T14:57:19.419Z",
+    "timestamp": "2026-12-15T10:26:54.953Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
           "type": "application",
           "name": "cyclonedx-npm",
           "group": "@cyclonedx",
-          "version": "6.0.1",
+          "version": "7.0.1",
           "author": "Jan Kowalleck",
           "description": "Create CycloneDX Software Bill of Materials (SBOM) from NPM projects.",
           "licenses": [
@@ -59,7 +59,7 @@
           "type": "library",
           "name": "cyclonedx-library",
           "group": "@cyclonedx",
-          "version": "10.4.0",
+          "version": "10.5.1",
           "author": "Jan Kowalleck",
           "description": "Core functionality of CycloneDX for JavaScript (Node.js or WebBrowser).",
           "licenses": [
@@ -5386,8 +5386,8 @@
     {
       "type": "library",
       "name": "zone.js",
-      "version": "0.16.3",
-      "bom-ref": "books@0.1.0|zone.js@0.16.3",
+      "version": "0.16.4",
+      "bom-ref": "books@0.1.0|zone.js@0.16.4",
       "author": "Brian Ford",
       "description": "Zones for JavaScript",
       "licenses": [
@@ -5398,7 +5398,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/zone.js@0.16.3",
+      "purl": "pkg:npm/zone.js@0.16.4",
       "externalReferences": [
         {
           "url": "git://github.com/angular/angular.git#packages/zone.js",
@@ -5416,12 +5416,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/zone.js/-/zone.js-0.16.3.tgz",
+          "url": "https://registry.npmjs.org/zone.js/-/zone.js-0.16.4.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "8a15cbf7ebe16321215f3e130cda4778039937d155adba20d0897ae0e204236f143ff9f901a23a82c71c46e38705fc7edb4e9a833ca82b9dbb6d820ed05a32e8"
+              "content": "98bbae8da5e29690554186fa88df4db9264b96fb0e28d7589ab07928adb84c886aa077a44471925a6ce7d14414c604497a4c32aadfb44894a3600c24ee0e0045"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -28912,7 +28912,7 @@
         "books@0.1.0|rxjs@7.8.2",
         "books@0.1.0|tslib@2.8.1",
         "books@0.1.0|typescript@6.0.3",
-        "books@0.1.0|zone.js@0.16.3"
+        "books@0.1.0|zone.js@0.16.4"
       ]
     },
     {
@@ -29277,7 +29277,7 @@
         "books@0.1.0|@angular/compiler@22.2.4",
         "books@0.1.0|rxjs@7.8.2",
         "books@0.1.0|tslib@2.8.1",
-        "books@0.1.0|zone.js@0.16.3"
+        "books@0.1.0|zone.js@0.16.4"
       ]
     },
     {
@@ -29600,7 +29600,7 @@
       "ref": "books@0.1.0|typescript@6.0.3"
     },
     {
-      "ref": "books@0.1.0|zone.js@0.16.3"
+      "ref": "books@0.1.0|zone.js@0.16.4"
     },
     {
       "ref": "books@0.1.0|@ampproject/remapping@2.3.0",
